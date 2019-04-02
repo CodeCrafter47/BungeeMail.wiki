@@ -55,7 +55,7 @@ Messages
 --------
 
 Almost all messages can be customized.
-Have a look at [Text Format](Text%20Format.md) for different formatting options.
+Have a look at [Text Format](Text-Format) for different formatting options.
 
 #### Login
 
