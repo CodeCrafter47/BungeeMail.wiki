@@ -16,7 +16,7 @@
    Send a mail with content `<message>` to `<recipient>`.
    Note that you can only send messages to players that have played on the server at least once after the plugin has been installed.
    
-   _Permission:_ `bungeemail.use`
+   _Permission:_ `bungeemail.use` and `bungeemail.send`
    
  * `/mail help`
  
