@@ -116,8 +116,10 @@ messageSentToAll: "&aYou just sent %num% mails."
 receivedNewMessage: "&cYou just received a new mail. Type [command]/mail list[/command] to see it."
 ```
 
-`messageSent` is used to confirm success of the `/mail send` command.
+`messageSent` is used to confirm success of the `/mail send` command. Use `%receiver%` to insert the recipient name and `%message%` to insert the message sent.
+
 `messageSentToAll` is used to confirm success of the `/mail sendall` command. Use `%num%` to refer to the number of mails sent.
+
 `receivedNewMessage` is sent to a player when he receives a message while online.
 
 #### Deleting Mail
