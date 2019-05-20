@@ -105,6 +105,8 @@ In `oldMessage` and `newMessage` the following placeholders can be used:
 | --- | --- |
 | `%sender%` | Name of the sender. |
 | `%time%` | Time when the mail has been sent. Using `hh:mm:ss` format. |
+| `%time_<format>%` | Time when the mail has been sent. The format is configurable. See <https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html> for documentation of the format. Example: `%time_d. MMM, h:mm a%` leads to `20. May, 11:01 PM`. |
+| `%time_<format>_<timezone>%` | Time when the mail has been sent. The format and time zone are configurable. The time zone can be full name like `America/Los_Angeles` or a custom id like `GMT+8`. |
 | `%id%` | Internal id if the mail. Useful for commands. |
 | `%message%` | Content of the mail. |
 
