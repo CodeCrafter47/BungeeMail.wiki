@@ -23,6 +23,11 @@ showMailsOnServerSwitch: true
 ```
 If `showMailsOnServerSwitch` is set to true whenever they switch servers, players will see the same message as on login.
 
+```yaml
+enable_tab_complete: true
+```
+The `enable_tab_complete` is used to configure whether tab completion of player names in the mail command is enabled.
+You might want to disable this on large servers.
 
 Storage
 -------
