@@ -38,7 +38,7 @@
    
    _Permission:_ `bungeemail.use`
    
- * `/mail del read`
+ * `/mail del all`
  
    Delete all mails.
    
